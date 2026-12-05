@@ -98,5 +98,6 @@ onBeforeUnmount(() => clearInterval(timer))
         </div>
       </div>
     </div>
+
   </section>
 </template>
