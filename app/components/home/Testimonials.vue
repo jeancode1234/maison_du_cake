@@ -36,7 +36,7 @@ onBeforeUnmount(() => clearInterval(timer))
       </div>
 
       <div
-        class="relative mt-20 overflow-hidden rounded-[18px] border border-gold/25 bg-white shadow-[0_24px_80px_rgba(73,54,58,.08)]"
+        class="relative mt-20 overflow-hidden rounded-[18px] border border-gold/25 bg-cream shadow-[0_24px_80px_rgba(67,43,58,.08)]"
         @mouseenter="paused = true"
         @mouseleave="paused = false"
       >

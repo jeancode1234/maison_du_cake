@@ -35,7 +35,7 @@ watch(
     class="fixed inset-x-0 top-0 z-50 border-b transition duration-500 ease-soft"
     :class="[
       hidden ? '-translate-y-full' : 'translate-y-0',
-      scrolled ? 'border-blush/60 bg-white/95 backdrop-blur-sm' : 'border-transparent bg-white',
+      scrolled ? 'border-blush/60 bg-cream/95 backdrop-blur-sm' : 'border-transparent bg-cream',
     ]"
   >
     <div class="wrap flex h-20 items-center justify-between gap-8 md:h-24">

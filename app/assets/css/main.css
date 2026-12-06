@@ -4,7 +4,7 @@
 
 @layer base {
   html {
-    @apply scroll-smooth bg-white text-cocoa antialiased;
+    @apply scroll-smooth bg-cream text-cocoa antialiased;
   }
   body {
     @apply font-sans text-[15px] leading-[1.75] selection:bg-blush selection:text-cocoa;
@@ -33,7 +33,7 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2.5 rounded-full bg-blush px-7 py-3.5 text-[13px] font-medium tracking-[0.04em] text-cocoa shadow-[0_12px_30px_rgba(73,54,58,.12)] transition duration-500 ease-soft hover:-translate-y-0.5 hover:bg-[#f3dfe2] active:scale-[0.985];
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full bg-berry px-7 py-3.5 text-[13px] font-medium tracking-[0.04em] text-cream shadow-[0_12px_30px_rgba(67,43,58,.16)] transition duration-500 ease-soft hover:-translate-y-0.5 hover:bg-[#b9657b] active:scale-[0.985];
   }
   .btn-light {
     @apply inline-flex items-center justify-center gap-2.5 rounded-full bg-cream px-7 py-3.5 text-[13px] font-medium tracking-[0.04em] text-cocoa transition duration-500 ease-soft hover:-translate-y-0.5 hover:bg-blush/60 active:scale-[0.985];

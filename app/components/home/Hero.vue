@@ -25,7 +25,7 @@
           eager
         />
       </div>
-      <div class="absolute -bottom-7 -left-8 hidden rounded-full border border-gold/50 bg-white px-5 py-3 text-[11px] uppercase tracking-[0.16em] text-cocoa/65 shadow-sm sm:block">
+      <div class="absolute -bottom-7 -left-8 hidden rounded-full border border-gold/50 bg-cream px-5 py-3 text-[11px] uppercase tracking-[0.16em] text-cocoa/65 shadow-sm sm:block">
         Fait avec intention
       </div>
     </div>

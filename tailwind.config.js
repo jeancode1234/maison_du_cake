@@ -4,10 +4,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        cream: '#FFF7F7',
-        blush: '#EBCBD2',
-        gold: '#C5A46D',
-        cocoa: '#49363A',
+        cream: '#FFF9F5',
+        blush: '#E8BFC8',
+        berry: '#C9788C',
+        gold: '#C9A66B',
+        cocoa: '#432B3A',
       },
       fontFamily: {
         display: ['"Cormorant Garamond"', 'Georgia', 'serif'],

@@ -18,9 +18,9 @@ onMounted(() => finishLoading())
 
 <template>
   <div>
-    <NuxtLoadingIndicator color="#C5A46D" :height="1" />
+    <NuxtLoadingIndicator color="#C9A66B" :height="1" />
     <Transition name="luxury-loader">
-      <div v-if="isLoading" class="fixed inset-0 z-[100] flex items-center justify-center bg-blush text-cocoa" aria-label="Chargement de La Maison du Cake" role="status">
+      <div v-if="isLoading" class="fixed inset-0 z-[100] flex items-center justify-center bg-cream text-cocoa" aria-label="Chargement de La Maison du Cake" role="status">
         <div class="loader-orbit absolute h-56 w-56 rounded-full border border-gold/45" aria-hidden="true" />
         <div class="loader-orbit loader-orbit-delayed absolute h-72 w-72 rounded-full border border-cocoa/15" aria-hidden="true" />
         <div class="relative flex flex-col items-center text-center">
