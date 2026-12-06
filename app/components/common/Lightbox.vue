@@ -50,17 +50,17 @@ onBeforeUnmount(() => {
     <Transition name="fade">
       <div
         v-if="current"
-        class="fixed inset-0 z-[70] flex flex-col bg-cocoa/95 text-cream"
+        class="fixed inset-0 z-[70] flex flex-col bg-blush/95 text-cocoa"
         role="dialog"
         aria-modal="true"
         aria-label="Visualisation de la création"
       >
         <div class="flex items-center justify-between px-6 py-5 md:px-10">
-          <p class="text-[13px] text-cream/55">{{ modelValue + 1 }} / {{ items.length }}</p>
+            <p class="text-[13px] text-cocoa/55">{{ modelValue + 1 }} / {{ items.length }}</p>
           <button
             ref="closeBtn"
             type="button"
-            class="p-2 text-cream/80 transition hover:text-cream"
+            class="p-2 text-cocoa/80 transition hover:text-cocoa"
             aria-label="Fermer"
             @click="close"
           >
@@ -80,7 +80,7 @@ onBeforeUnmount(() => {
           </div>
           <button
             type="button"
-            class="absolute left-2 top-1/2 -translate-y-1/2 p-3 text-cream/70 transition hover:text-cream md:left-6"
+            class="absolute left-2 top-1/2 -translate-y-1/2 p-3 text-cocoa/70 transition hover:text-cocoa md:left-6"
             aria-label="Création précédente"
             @click="step(-1)"
           >
@@ -88,7 +88,7 @@ onBeforeUnmount(() => {
           </button>
           <button
             type="button"
-            class="absolute right-2 top-1/2 -translate-y-1/2 p-3 text-cream/70 transition hover:text-cream md:right-6"
+            class="absolute right-2 top-1/2 -translate-y-1/2 p-3 text-cocoa/70 transition hover:text-cocoa md:right-6"
             aria-label="Création suivante"
             @click="step(1)"
           >
@@ -98,7 +98,7 @@ onBeforeUnmount(() => {
 
         <div class="px-6 pb-8 pt-5 text-center md:px-10">
           <p class="font-display text-2xl">{{ current.name }}</p>
-          <p class="mt-1 text-[14px] text-cream/60">{{ current.description }}</p>
+          <p class="mt-1 text-[14px] text-cocoa/60">{{ current.description }}</p>
         </div>
       </div>
     </Transition>

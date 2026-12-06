@@ -50,7 +50,7 @@ useSeoMeta({
 
 <template>
   <div>
-    <section class="relative min-h-[620px] overflow-hidden bg-cocoa text-cream md:min-h-[680px]">
+    <section class="relative min-h-[620px] overflow-hidden bg-blush text-cocoa md:min-h-[680px]">
       <div class="absolute inset-0" aria-hidden="true">
         <TransitionGroup name="hero-slide">
           <img

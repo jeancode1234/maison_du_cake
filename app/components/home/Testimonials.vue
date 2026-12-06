@@ -41,13 +41,13 @@ onBeforeUnmount(() => clearInterval(timer))
         @mouseleave="paused = false"
       >
         <div class="grid min-h-[340px] md:grid-cols-[.8fr_1.6fr]">
-          <div class="relative hidden overflow-hidden bg-cocoa p-10 text-cream md:flex md:flex-col md:justify-between">
+          <div class="relative hidden overflow-hidden bg-blush p-10 text-cocoa md:flex md:flex-col md:justify-between">
             <div class="absolute -right-16 -top-16 h-48 w-48 rounded-full border border-gold/30" aria-hidden="true" />
             <div class="absolute -bottom-20 -left-16 h-52 w-52 rounded-full border border-blush/20" aria-hidden="true" />
             <Quote class="relative h-10 w-10 text-gold" stroke-width="1" />
             <div class="relative">
               <p class="eyebrow text-blush">La voix de nos clients</p>
-              <p class="mt-4 max-w-[210px] font-display text-3xl leading-tight text-cream">Des moments doux, imaginés avec vous.</p>
+              <p class="mt-4 max-w-[210px] font-display text-3xl leading-tight text-cocoa">Des moments doux, imaginés avec vous.</p>
             </div>
           </div>
 

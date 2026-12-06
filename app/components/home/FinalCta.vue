@@ -11,11 +11,11 @@ defineProps({
 </script>
 
 <template>
-  <section v-reveal class="bg-cocoa text-cream">
+  <section v-reveal class="bg-blush text-cocoa">
     <div class="wrap flex flex-col items-center py-28 text-center md:py-40">
       <span class="h-px w-16 bg-gold" aria-hidden="true" />
-      <h2 class="mt-12 max-w-3xl text-4xl text-cream md:text-6xl">{{ title }}</h2>
-      <p class="mt-8 max-w-lg text-[16px] leading-relaxed text-cream/70">{{ text }}</p>
+      <h2 class="mt-12 max-w-3xl text-4xl text-cocoa md:text-6xl">{{ title }}</h2>
+      <p class="mt-8 max-w-lg text-[16px] leading-relaxed text-cocoa/70">{{ text }}</p>
       <NuxtLink :to="to" class="btn-light mt-12">{{ cta }}</NuxtLink>
     </div>
   </section>
